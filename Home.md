@@ -4,6 +4,9 @@ Le wiki de mon projet chef d'œuvre
 Quoi (problème) pour qui (utilisateurs) comment (solution).
 Quoi (problème) pour qui (rôles) comment (réponse aux besoins).
 Objectif : résumer tout ca en quelques phrases synthétiques (4/5 phrases).
+Création d'une application web pour mettre en relation des médecins et des patients. Ce sera une application de recherche de médecins, de gestion de
+RDV, de partage de documents. Il y aura une interface coté patient et une autre coté médecin. 
+
 
 ## Les utilisateurs de mon application
 Détailler le "qui", les rôles, qui fait quoi dans mon application.
