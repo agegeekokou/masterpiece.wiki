@@ -1,9 +1,10 @@
-<!-- Le wiki de mon projet chef d'œuvre -->
+Le wiki de mon projet chef d'œuvre 
+
 
 ## Pitch du projet
-Quoi (problème) pour qui (utilisateurs) comment (solution).
+<em>Quoi (problème) pour qui (utilisateurs) comment (solution).
 Quoi (problème) pour qui (rôles) comment (réponse aux besoins).
-Objectif : résumer tout ca en quelques phrases synthétiques (4/5 phrases). <br>
+Objectif : résumer tout ca en quelques phrases synthétiques (4/5 phrases).</em> <br>
 Création d'une application web pour mettre en relation des médecins et des patients. Ce sera une application de recherche de médecins, de gestion de
 RDV, de partage de documents. Il y aura une interface coté patient et une autre coté médecin. L'utilisateur peut créer un compte et utiliser les
 différentes fonctionnalités. 
