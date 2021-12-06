@@ -2,7 +2,7 @@ Le wiki de mon projet chef d'œuvre
 
 
 ## Pitch du projet
-<em>Quoi (problème) pour qui (utilisateurs) comment (solution).
+<em style="color:red">Quoi (problème) pour qui (utilisateurs) comment (solution).
 Quoi (problème) pour qui (rôles) comment (réponse aux besoins).
 Objectif : résumer tout ca en quelques phrases synthétiques (4/5 phrases).</em> <br>
 Création d'une application web pour mettre en relation des médecins et des patients. Ce sera une application de recherche de médecins, de gestion de
