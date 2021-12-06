@@ -15,14 +15,19 @@ Administrateur: un rôle qui permet de tout faire dans l'application, comme édi
 <br>
 Les patients pourront:
                        <ul>
-                       - créer un compte utilisateur
-                       - rechercher des médecins
-                       - prendre RDV, les reporter, les annuler
-                       - échanger des documents
+                       <li>créer un compte utilisateur</li>
+                       <li>rechercher des médecins</li>
+                       <li>prendre RDV, les reporter, les annuler</li>
+                       <li>échanger des documents</li>
                        </ul>
-Les médecins pourront: - créer un compte utilisateur
-                       - proposer des RDV, les reporter, les annuler
-                       - échanger des documents
+
+Les médecins pourront:  
+                       <ul>                      
+                       <li>créer un compte utilisateur</li>
+                       <li>proposer des RDV, les reporter, les annuler</li>
+                       <li>échanger des documents</li>
+                       </ul>
+
 
 ## Identifier les principales fonctionnalités
 A ajouter dans le "dashboard" du repository. 
