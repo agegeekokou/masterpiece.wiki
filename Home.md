@@ -14,7 +14,7 @@ différentes fonctionnalités.
 ## Les utilisateurs de mon application
 <em>Détailler le "qui", les rôles, qui fait quoi dans mon application.
 Administrateur: un rôle qui permet de tout faire dans l'application, comme éditer, modifier, supprimer n'importe quel données.</em>
-<br>
+<br><br>
 Les patients pourront:
                        <ul>
                        <li>créer un compte utilisateur</li>
