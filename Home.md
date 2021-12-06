@@ -1,4 +1,4 @@
-Le wiki de mon projet chef d'œuvre
+<!-- Le wiki de mon projet chef d'œuvre -->
 
 ## Pitch du projet
 Quoi (problème) pour qui (utilisateurs) comment (solution).
